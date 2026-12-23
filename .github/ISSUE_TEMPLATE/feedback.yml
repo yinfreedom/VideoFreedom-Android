@@ -1,0 +1,38 @@
+name: Feedback / 问题与建议
+description: Report a problem or request a feature in English or Chinese. 可使用中文反馈。
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Leave out personal details, credentials, file paths and private media.
+        这里的内容会公开，请勿提供个人信息、账号凭据、文件路径或私人影像。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Topic / 类型
+      options:
+        - Export or quality / 导出或画质
+        - File selection or size limit / 选取文件或大小上限
+        - Install or update / 安装或升级
+        - Interface or language / 界面或语言
+        - Feature request / 改进建议
+        - Other / 其他
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: App and Android versions / 应用与安卓版本
+      placeholder: 0.5.0-beta.2 · Android 15
+  - type: textarea
+    id: explanation
+    attributes:
+      label: What happened or what would you like to do? / 遇到了什么问题或想怎样改进？
+      description: Steps, expected outcome and actual result help us reproduce a bug. 可粘贴应用中的纯文字反馈，并补充操作步骤、预期和结果。
+    validations:
+      required: true
+  - type: input
+    id: media
+    attributes:
+      label: Video details if relevant / 视频信息（选填）
+      placeholder: MP4 · H.264 · 3 clips · 41.49 MB → 25 MB
